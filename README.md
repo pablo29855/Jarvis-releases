@@ -32,23 +32,27 @@ Los instaladores no están firmados, así que Windows y macOS muestran un aviso 
 ## Qué hace
 
 - **Conversación por voz en tiempo real.** Te responde en el idioma en que le hablas. También puedes escribirle, incluso mientras está hablando.
-- **Palabra de activación sin internet.** Di "Jarvis" para despertarlo. La detección corre en tu equipo con [Vosk](https://alphacephei.com/vosk/): el audio no sale mientras está en espera.
+- **Palabra de activación sin internet.** Di "Jarvis" para despertarlo. La detección corre en tu equipo con [Vosk](https://alphacephei.com/vosk/): el audio no sale mientras está en espera. Después de responder sigue escuchando 8 segundos, así puedes seguir la charla sin repetir "Jarvis".
+- **Atajo para hablar.** Pulsa **Alt+J** en cualquier aplicación y te escucha sin decir "Jarvis". Si estaba silenciado, escucha esa orden y vuelve a silenciarse. Un tono corto avisa que empezó a escuchar (hay cuatro para escoger, o se apaga). El atajo se cambia en *Ajustes > Audio y voz*.
+- **Sabe dónde estás.** Toma la ubicación del PC (o la ciudad que le dijiste, o tu conexión) para el clima y lo cercano, y solo pregunta si no la consigue.
 - **Varios motores de IA.** Gemini Live (por defecto), Claude (API o suscripción), OpenAI, OpenRouter, Groq, DeepSeek u Ollama en local.
 - **Control del equipo.** Abre aplicaciones y maneja ventanas, archivos, volumen, brillo, teclado y ratón.
 - **Tareas autónomas.** Un agente ReAct resuelve tareas de varios pasos en segundo plano: decide cada paso viendo el resultado del anterior y corrige el rumbo si algo falla. El panel OPERACIONES muestra cada tarea y el paso en que va.
 - **Habilidades aprendidas.** Si no tiene una herramienta para algo, escribe un script, lo prueba y lo guarda solo si funciona. Antes de una acción de riesgo pide confirmación.
 - **Visión y archivos.** Analiza tu pantalla, la cámara y los archivos que arrastras a la ventana (PDF, Word, Excel, código, imágenes).
-- **Correo.** Lee, busca, redacta y responde en Outlook / Microsoft 365, Gmail o IMAP. Solo envía cuando le dices que sí.
+- **Correo.** Lee, busca, redacta y responde en Outlook / Microsoft 365, Gmail, Yahoo, iCloud o IMAP. Añades tus cuentas en *Ajustes > Conexiones* y pruebas la conexión ahí mismo. Solo envía cuando le dices que sí.
 - **Mensajes y música.** Telegram, WhatsApp, YouTube y Apple Music.
 - **JARVIS en Telegram.** Escríbele o mándale notas de voz a tu bot desde el móvil: lo hace en tu PC en silencio, con la misma memoria y conversación, y te responde por texto o con una nota de voz. Ver [Telegram](#telegram).
 - **Luces Bluetooth.** Controla el controlador LED SP621E (BanlanX). Solo confirma un cambio cuando el controlador responde.
-- **Memoria y personalidad.** Recuerda tus preferencias entre conversaciones y adapta el tono: pídele "más formal" o "respuestas cortas" y lo mantiene.
+- **Emociones y personalidad.** Tiene un ánimo que cambia con lo que pasa (le agradeces, bromeas, algo falla o sale bien) y vuelve poco a poco a su forma de ser; pregúntale cómo se siente y te dice por qué. Su personalidad son ocho rasgos (humor, ironía, calidez, energía, formalidad, detalle, curiosidad y franqueza) que ajustas en *Ajustes > Inteligencia* o pidiéndoselo ("sé más formal", "menos sarcasmo"), y que se adaptan poco a poco a ti después de cada charla.
+- **Memoria.** Recuerda tus preferencias y lo que vivieron juntos entre conversaciones, y no te repite historias.
 - **JARVIS ID (opcional).** Inicia sesión con Google para sincronizar tu memoria entre tus equipos. Las claves de API y las contraseñas nunca se sincronizan.
 - **Mini-orbe.** Al minimizar JARVIS queda un orbe flotante en una esquina de la pantalla. Cambia de color según escucha, piensa o habla. Con un clic abres un chat pequeño a su lado, y con doble clic la ventana completa. Arrástralo a un borde y se guarda como pestaña. **Ctrl+Alt+J** lo muestra u oculta. Se esconde solo cuando juegas o ves algo a pantalla completa.
-- **Modo ambiente.** Con **F11** JARVIS ocupa toda la pantalla con el reactor, el reloj, la fecha, las tareas en curso y lo que dice. Sal con Esc, F11 o doble clic.
+- **Modo ambiente.** Con **F11** JARVIS ocupa toda la pantalla con el reactor, el reloj, la fecha, el clima, las tareas en curso y lo que dice. Sal con Esc, F11 o doble clic.
 - **Hazlo tuyo.** Tema claro, oscuro o igual que Windows, cinco estilos de color o los tuyos propios, transparencia, brillo, rejilla y esquinas. Todo se ve al instante. Puedes exportar tu tema e importarlo en otro equipo.
 - **Tu voz.** Elige voz, velocidad y volumen. Todos los ajustes se aplican al guardar, sin reiniciar.
 - **Sabe lo que puede hacer.** Comprueba qué herramientas funcionan en tu equipo antes de prometer algo.
+- **Recorrido de bienvenida.** La primera vez te muestra cada parte de la ventana y de los ajustes, paso a paso. Puedes omitirlo y volver a verlo en *Ajustes > Acerca de*.
 
 ---
 
@@ -60,11 +64,11 @@ El botón de ajustes (arriba a la derecha) o **Ctrl+,** abre los ajustes a panta
 |---|---|
 | **General** | Mini-orbe, ventana e inicio automático con el sistema. |
 | **Personalización** | Tema, estilos de color, colores propios y efectos (transparencia, brillo, rejilla y esquinas), con vista previa. |
-| **Audio y voz** | Micrófono, altavoz, la voz de JARVIS y las voces de quienes le hablan. |
-| **Inteligencia** | Motor de IA, modelo, esfuerzo y motor de respaldo. |
-| **Conexiones** | Todas las claves de API y Telegram. |
+| **Audio y voz** | Micrófono, altavoz, la voz de JARVIS, las voces de quienes le hablan, el atajo para hablar (Alt+J) y el sonido al escuchar. |
+| **Inteligencia** | Motor de IA, modelo, esfuerzo, motor de respaldo y personalidad y emociones. |
+| **Conexiones** | Todas las claves de API, tus cuentas de correo y Telegram. |
 | **Cuenta** | JARVIS ID: inicio de sesión, sincronización de memoria y tus equipos. |
-| **Acerca de** | Versión, buscar actualizaciones y créditos. |
+| **Acerca de** | Versión, buscar actualizaciones, el recorrido guiado y créditos. |
 
 Los colores y el tema se ven al momento. **GUARDAR CAMBIOS** guarda y aplica el resto sin reiniciar JARVIS; **Descartar** deshace lo que no guardaste.
 
@@ -92,7 +96,7 @@ Las claves se guardan solo en tu equipo, en `config/api_keys.json`.
 <details>
 <summary><b>Configurar correo</b></summary>
 
-Añade tus cuentas a `config/api_keys.json`:
+En *Ajustes > Conexiones > Correo* eliges el tipo de cuenta, escribes los datos, pulsas **Probar conexión** y **AÑADIR**. También puedes añadirlas a mano en `config/api_keys.json`:
 
 ```json
 "email_accounts": [
@@ -134,17 +138,18 @@ El botón del micrófono (o **F4**) silencia el micrófono. También puedes ped�
 - Windows 10 u 11 de 64 bits.
 - Unos 2 GB libres.
 - Micrófono y altavoces (opcional: también se puede escribir).
-- No hace falta ser administrador ni instalar Python.
+- No hace falta instalar Python. Para instalarlo para todos los usuarios (en Archivos de programa) Windows pide permiso de administrador; solo para ti, no.
 
 ### Pasos
 
 1. Descarga [Jarvis-Setup.exe](https://github.com/pablo29855/Jarvis-releases/releases/latest/download/Jarvis-Setup.exe).
 2. Haz doble clic en el archivo.
 3. Si aparece **"Windows protegió su PC"** (SmartScreen), pulsa **Más información** y luego **Ejecutar de todas formas**. Sale porque el instalador no está firmado.
-4. Sigue el asistente. Puedes marcar **Create a desktop shortcut** para tener un acceso directo en el escritorio.
-5. Al final, deja marcado **Launch JARVIS** y pulsa **Finish**.
+4. Elige **Instalar para todos los usuarios** (recomendado) o **Instalar solo para mí**.
+5. Sigue el asistente: puedes cambiar la carpeta con **Examinar** y marcar **Crear un acceso directo en el escritorio**.
+6. Al final, deja marcado **Abrir JARVIS ahora** y pulsa **Finalizar**. La primera vez te guía con un recorrido corto.
 
-JARVIS se instala solo para tu usuario, en `%LOCALAPPDATA%\Programs\Jarvis`.
+Por defecto JARVIS va a `C:\Program Files\JARVIS` (para todos) o a `%LOCALAPPDATA%\Programs\JARVIS` (solo para ti). Si ya tenías una versión instalada en otra carpeta, la primera vez que abras la nueva trae tus claves y tu memoria. En Archivos de programa solo quien lo instaló puede escribir en su carpeta (claves, memoria, registro): si otra persona de este PC quiere usar JARVIS con lo suyo, que lo instale **solo para ella**.
 
 ### Cómo abrirlo
 
@@ -154,7 +159,7 @@ JARVIS se instala solo para tu usuario, en `%LOCALAPPDATA%\Programs\Jarvis`.
 
 ### Actualizar
 
-Desde la 2.9.1, JARVIS se actualiza solo: al arrancar, una vez al día o cuando pulsas **Buscar actualizaciones**, descarga la versión nueva, se cierra, la instala y vuelve a abrirse. Borra los archivos que la versión nueva ya no usa y el instalador descargado. Conserva tus claves y tu memoria. Antes de usar una versión nueva por primera vez, JARVIS hace una copia de seguridad de tus datos en la carpeta `backups`. Para que solo avise sin instalar, pon `"auto_update": false` en `config/api_keys.json`.
+Desde la 2.9.1, JARVIS se actualiza solo: al arrancar, una vez al día o cuando pulsas **Buscar actualizaciones**, avisa que se va a actualizar, descarga la versión nueva, se cierra, la instala mostrando el progreso y vuelve a abrirse. Borra los archivos que la versión nueva ya no usa y el instalador descargado. Conserva tus claves y tu memoria. Antes de usar una versión nueva por primera vez, JARVIS hace una copia de seguridad de tus datos en la carpeta `backups`. Para que solo avise sin instalar, pon `"auto_update": false` en `config/api_keys.json`.
 
 Con versiones anteriores a la 2.9.1, descarga el instalador nuevo y ejecútalo.
 
@@ -168,7 +173,7 @@ Configuración de Windows > Aplicaciones > **JARVIS** > Desinstalar. El desinsta
 |---|---|
 | No aparece "Ejecutar de todas formas" | Pulsa primero **Más información**. Si tu antivirus bloquea el archivo, revisa su cuarentena y permite `Jarvis-Setup.exe`. |
 | JARVIS no te oye | Configuración de Windows > Privacidad y seguridad > **Micrófono**: activa el acceso para aplicaciones de escritorio. Revisa también el micrófono elegido en Ajustes > Audio y voz. |
-| Se abre y se cierra | Abre `%LOCALAPPDATA%\Programs\Jarvis\app\jarvis.log` con el Bloc de notas. La última línea suele decir qué falló. |
+| Se abre y se cierra | Abre `app\jarvis.log`, dentro de la carpeta donde instalaste JARVIS, con el Bloc de notas. La última línea suele decir qué falló. |
 | Dice que falta una clave | Ajustes > Conexiones > Claves de API: pon la clave del motor elegido. |
 
 ---
